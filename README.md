@@ -1,144 +1,135 @@
-## DEVELOPMENT EXPERTISE
+## ENGINEERING & DEVELOPMENT
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=SOFTWARE+ENGINEERING;FULL-STACK+WEB+DEVELOPMENT;MOBILE+APPLICATION+DEVELOPMENT;MINECRAFT+PLUGIN+ENGINEERING;CLOUD+%26+DEVOPS" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=FULL-STACK+WEB+ENGINEERING;MINECRAFT+PLUGIN+DEVELOPMENT;CLOUD+%26+DEVOPS+ENGINEERING;BUILDING+SCALABLE+DIGITAL+SYSTEMS" />
 
 <p>
-  <samp>Building scalable applications, intelligent systems, and digital experiences.</samp>
+  <samp>Engineering modern applications, custom systems, and reliable infrastructure.</samp>
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:58A6FF,100:7B61FF&height=2&width=1000" width="100%"/>
 
 </div>
 
 ---
 
-### 01. WEB ENGINEERING
+### 01 — WEB ENGINEERING
 
-Developing responsive websites, full-stack applications, and backend architectures with modern technologies.
+<sub>FULL-STACK DEVELOPMENT / BACKEND ARCHITECTURE / API INTEGRATION</sub>
 
-**Technologies**
+Building modern, responsive websites and scalable web applications with maintainable architecture and reliable backend systems.
+
+**TECHNOLOGY STACK**
 
 <p>
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,php,laravel,nodejs" />
 </p>
 
-| Domain | Technologies & Capabilities |
+| Engineering Area | Technologies |
 |:--|:--|
 | Frontend | HTML5, CSS3, JavaScript, React, Tailwind CSS |
-| Backend | PHP, Laravel, Node.js, RESTful APIs |
+| Backend | PHP, Laravel, Node.js |
 | Database | MySQL, Firebase, Supabase |
-| Integration | Authentication, Payment Systems, Third-party APIs |
+| Integration | REST APIs, Authentication, Payment Systems |
+| Applications | Admin Dashboards, E-commerce, Management Systems |
 
-### 02. MOBILE ENGINEERING
+---
 
-Building cross-platform mobile applications with modern interfaces, cloud services, and reliable application architecture.
+### 02 — MINECRAFT ENGINEERING
 
-**Technologies**
+<sub>PLUGIN DEVELOPMENT / GAME SYSTEMS / SERVER ARCHITECTURE</sub>
 
-<p>
-<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio,java,kotlin" />
-</p>
-
-| Domain | Technologies & Capabilities |
-|:--|:--|
-| Framework | Flutter |
-| Languages | Dart, Java, Kotlin |
-| Backend | Firebase, REST APIs |
-| Services | Authentication, Cloud Firestore, Storage |
-| Development | Cross-platform applications, UI/UX, API integration |
-
-### 03. MINECRAFT ENGINEERING
-
-Designing and developing custom Minecraft plugins, multiplayer systems, and server infrastructure.
+Developing custom Minecraft plugins, advanced gameplay mechanics, and multiplayer server infrastructure.
 
 <div align="center">
 
 <img src="https://img.shields.io/badge/MINECRAFT-JAVA%20EDITION-55AA55?style=flat-square&logo=minecraft&logoColor=white"/>
-<img src="https://img.shields.io/badge/PAPER-PLUGIN%20DEVELOPMENT-FFFFFF?style=flat-square&logo=paper&logoColor=black"/>
-<img src="https://img.shields.io/badge/SPIGOT-SERVER%20DEVELOPMENT-ED9B40?style=flat-square"/>
+<img src="https://img.shields.io/badge/PAPER-PLUGIN%20API-FFFFFF?style=flat-square&logo=paper&logoColor=black"/>
+<img src="https://img.shields.io/badge/SPIGOT-SERVER%20SYSTEMS-ED9B40?style=flat-square"/>
 
 </div>
 
-**Technologies**
+**TECHNOLOGY STACK**
 
 <p>
 <img src="https://skillicons.dev/icons?i=java,maven,gradle,idea,git" />
 </p>
 
-| Domain | Technologies & Capabilities |
+| Engineering Area | Technologies |
 |:--|:--|
-| Plugin Engineering | Paper API, Spigot API, Java |
-| Game Mechanics | PvP, FFA, Duels, Kits, Combat |
-| Server Systems | Multi-world, NPCs, Scoreboards, GUIs |
-| Custom Features | Items, Abilities, Commands, Events |
-| Infrastructure | Configuration, Optimization, Administration |
+| Plugin Development | Java, Paper API, Spigot API |
+| Gameplay Systems | PvP, FFA, Duels, Kits, Combat |
+| Server Architecture | Multi-world, Arena Management |
+| Custom Mechanics | Items, Weapons, Abilities, Events |
+| Server Interfaces | Scoreboards, TAB, NPCs, GUIs |
+| Optimization | Performance, Configuration, Management |
 
-### 04. CLOUD & DEVOPS ENGINEERING
+---
 
-Managing cloud infrastructure, containerized applications, deployment environments, and Linux-based servers.
+### 03 — CLOUD & DEVOPS ENGINEERING
 
-**Technologies**
+<sub>CLOUD INFRASTRUCTURE / CONTAINERIZATION / DEPLOYMENT</sub>
+
+Deploying applications and managing Linux-based infrastructure with modern containerization and cloud technologies.
+
+**TECHNOLOGY STACK**
 
 <p>
 <img src="https://skillicons.dev/icons?i=docker,aws,linux,nginx,git,github,mysql,supabase" />
 </p>
 
-| Domain | Technologies & Capabilities |
+| Engineering Area | Technologies |
 |:--|:--|
 | Cloud Platforms | AWS, Alibaba Cloud |
 | Containerization | Docker |
 | Infrastructure | Linux, Nginx |
 | Version Control | Git, GitHub |
-| Deployment | Application Hosting, Server Configuration |
+| Data Services | MySQL, Supabase |
+| Deployment | Cloud Hosting, Server Configuration |
 
 ---
 
-## ENGINEERING WORKFLOW
+## DEVELOPMENT LIFECYCLE
 
 <div align="center">
 
 <table>
 <tr>
 <td align="center" width="20%">
-<b>01</b>
-<br/><br/>
-<strong>ANALYZE</strong>
-<br/>
-<sub>Requirements</sub>
+<h3>01</h3>
+<b>ANALYZE</b>
+<br/><sub>Requirements</sub>
 </td>
 <td align="center" width="20%">
-<b>02</b>
-<br/><br/>
-<strong>DESIGN</strong>
-<br/>
-<sub>Architecture</sub>
+<h3>02</h3>
+<b>ARCHITECT</b>
+<br/><sub>System Design</sub>
 </td>
 <td align="center" width="20%">
-<b>03</b>
-<br/><br/>
-<strong>DEVELOP</strong>
-<br/>
-<sub>Implementation</sub>
+<h3>03</h3>
+<b>ENGINEER</b>
+<br/><sub>Implementation</sub>
 </td>
 <td align="center" width="20%">
-<b>04</b>
-<br/><br/>
-<strong>VALIDATE</strong>
-<br/>
-<sub>Testing</sub>
+<h3>04</h3>
+<b>VALIDATE</b>
+<br/><sub>Testing</sub>
 </td>
 <td align="center" width="20%">
-<b>05</b>
-<br/><br/>
-<strong>DEPLOY</strong>
-<br/>
-<sub>Maintenance</sub>
+<h3>05</h3>
+<b>DEPLOY</b>
+<br/><sub>Production</sub>
 </td>
 </tr>
 </table>
 
 <br/>
 
-<samp>ENGINEERED WITH PURPOSE. BUILT TO SCALE.</samp>
+<img src="https://img.shields.io/badge/ENGINEERING-QUALITY%20FIRST-58A6FF?style=for-the-badge"/>
+
+<br/><br/>
+
+<sub>BUILDING WITH PURPOSE. ENGINEERING FOR THE FUTURE.</sub>
 
 </div>
