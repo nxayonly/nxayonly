@@ -1,48 +1,111 @@
-
-
 ## 🎮 Minecraft Development
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=55FF55&center=true&vCenter=true&width=600&lines=Minecraft+Plugin+Developer;Paper+%26+Spigot+Server+Developer;Custom+PvP+%26+Minigame+Systems;Minecraft+Server+Administrator](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=20\&duration=3000\&pause=1000\&color=55FF55\&center=true\&vCenter=true\&width=600\&lines=Minecraft+Plugin+Developer;Paper+%26+Spigot+Server+Developer;Custom+PvP+%26+Minigame+Systems;Minecraft+Server+Administrator)" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=3" width="100%"/>
 
-\</div>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=900&color=55FF55&center=true&vCenter=true&width=650&lines=MINECRAFT+PLUGIN+DEVELOPER;PAPER+%26+SPIGOT+DEVELOPER;CUSTOM+PVP+SYSTEM+BUILDER;SERVER+%26+WEB+DEVELOPER" />
 
-I develop and customize Minecraft servers, plugins, and gaming experiences, focusing on performance, PvP mechanics, and custom gameplay systems.
+<br/>
 
-### ⚔️ Minecraft Skills & Technologies
+<img src="https://img.shields.io/badge/PLATFORM-MINECRAFT%20JAVA-55AA55?style=for-the-badge&logo=minecraft&logoColor=white"/>
+<img src="https://img.shields.io/badge/ECOSYSTEM-PAPERMC-FFFFFF?style=for-the-badge&logo=paper&logoColor=black"/>
+<img src="https://img.shields.io/badge/LANGUAGE-JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Minecraft-Java%20Edition-62B45A?style=for-the-badge&logo=minecraft&logoColor=white](https://img.shields.io/badge/Minecraft-Java%20Edition-62B45A?style=for-the-badge\&logo=minecraft\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/PaperMC-Server-FFFFFF?style=for-the-badge&logo=paper&logoColor=black](https://img.shields.io/badge/PaperMC-Server-FFFFFF?style=for-the-badge\&logo=paper\&logoColor=black)"/>   \<img src="[https://img.shields.io/badge/Spigot-Plugins-ED9B40?style=for-the-badge](https://img.shields.io/badge/Spigot-Plugins-ED9B40?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Java-Plugin%20Development-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-Plugin%20Development-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)"/> \</p>
+</div>
 
-### 🔧 Development Areas
+### ⚔️ What I Develop
 
-- ⚔️ Custom PvP systems and combat mechanics
-- 🏹 Duels, FFA, kits, and arena management
-- 🛡️ Custom commands, permissions, and player management
-- 🎒 Custom items, weapons, and abilities
-- 🌍 Multi-world management and teleportation systems
-- 📊 Scoreboards, TAB, NPCs, and server GUIs
-- ⚡ Plugin optimization and server performance
-- 🐳 Minecraft server deployment with Docker and Linux
+<table>
+<tr>
+<td width="50%">
 
-### 🧩 Minecraft Technologies
+**⚔️ Combat & PvP**
+- Custom PvP mechanics
+- FFA and Duel systems
+- Custom kits and abilities
+- Combat event handling
+- Arena management
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,maven,gradle,idea,vscode,git,docker,linux](https://skillicons.dev/icons?i=java,maven,gradle,idea,vscode,git,docker,linux)" />
-\</p>
+</td>
+<td width="50%">
 
-### 🌐 Website Development
+**🧩 Plugin Development**
+- Custom Paper plugins
+- Spigot plugin development
+- Commands and permissions
+- Event listeners
+- Configuration systems
 
-I also build websites and web-based management systems for gaming communities and Minecraft servers.
+</td>
+</tr>
+<tr>
+<td width="50%">
 
-- 💻 Minecraft server landing pages
-- 📊 Live server status dashboards
-- 🛒 Web shops and donation systems
-- 👤 Player profiles and statistics
-- 🔗 Discord integration and server information
-- ⚙️ Backend APIs and database integration
+**🌍 Server Development**
+- Multi-world management
+- Spawn and lobby systems
+- Scoreboards and TAB
+- NPCs and custom GUIs
+- Performance optimization
 
-### 🚀 My Development Focus
+</td>
+<td width="50%">
 
-**Build → Customize → Optimize → Deploy → Maintain**
+**🌐 Web Integration**
+- Minecraft server websites
+- Live server status
+- Player statistics
+- Web shop integration
+- REST API and databases
 
+</td>
+</tr>
+</table>
+
+### 🛠️ Minecraft Technology Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,maven,gradle,idea,vscode,git,docker,linux" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Paper-Plugin%20API-55AA55?style=flat-square"/>
+<img src="https://img.shields.io/badge/Spigot-Plugin%20API-ED9B40?style=flat-square"/>
+<img src="https://img.shields.io/badge/Maven-Build%20Tool-C71A36?style=flat-square"/>
+<img src="https://img.shields.io/badge/Gradle-Build%20Tool-02303A?style=flat-square"/>
+
+</div>
+
+### 🌐 Gaming Website Development
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=55FF55&center=true&vCenter=true&width=550&lines=Building+Websites+for+Gaming+Communities;Connecting+Minecraft+Servers+with+Web+APIs;Creating+Modern+Player+Experiences" />
+
+</div>
+
+- 💻 Modern Minecraft server websites
+- 📊 Real-time server monitoring dashboards
+- 🛒 E-commerce and donation platforms
+- 👤 Player profiles and leaderboards
+- 🔗 Discord API integration
+- ⚙️ Backend APIs and database systems
+
+### 🚀 Development Philosophy
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/01-BUILD-55AA55?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/02-CUSTOMIZE-55AA55?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/03-OPTIMIZE-55AA55?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/04-DEPLOY-55AA55?style=for-the-badge"/>
+
+<br/><br/>
+
+**"Turning ideas into plugins, servers, and experiences."**
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=3" width="100%"/>
