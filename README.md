@@ -1,108 +1,144 @@
-## 🚀 What I Build
+## DEVELOPMENT EXPERTISE
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=900&color=00C2FF&center=true&vCenter=true&width=700&lines=FULL-STACK+WEB+DEVELOPER;MOBILE+APPLICATION+DEVELOPER;MINECRAFT+PLUGIN+DEVELOPER;CLOUD+%26+DEVOPS+ENTHUSIAST" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=SOFTWARE+ENGINEERING;FULL-STACK+WEB+DEVELOPMENT;MOBILE+APPLICATION+DEVELOPMENT;MINECRAFT+PLUGIN+ENGINEERING;CLOUD+%26+DEVOPS" />
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=3" width="100%"/>
-
-</div>
-
-### 🌐 01. Web Development
-
-Building modern, responsive websites, full-stack applications, and powerful backend systems.
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,php,laravel,nodejs" />
+<p>
+  <samp>Building scalable applications, intelligent systems, and digital experiences.</samp>
+</p>
 
 </div>
-
-- 💻 Responsive websites and modern UI/UX
-- ⚙️ Full-stack web applications
-- 🔐 Authentication and authorization systems
-- 🗄️ REST APIs and database integration
-- 🛒 E-commerce and payment integration
-- 📊 Admin dashboards and management systems
-- 🔗 Discord API and third-party integrations
-
-### 📱 02. Mobile Application Development
-
-Creating cross-platform mobile applications with modern UI, backend integration, and real-time functionality.
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio,java,kotlin" />
-
-</div>
-
-- 📲 Cross-platform Android and iOS applications
-- 🎨 Modern mobile UI/UX design
-- 🔥 Firebase Authentication and Firestore
-- ☁️ Cloud database and storage integration
-- 🔔 Push notifications
-- 🔌 API integration and backend connectivity
-- 👤 User profiles and authentication systems
-
-### 🎮 03. Minecraft Development
-
-Developing custom Minecraft plugins, server systems, and gaming experiences.
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,maven,gradle,idea,vscode" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Minecraft-Java%20Edition-55AA55?style=for-the-badge&logo=minecraft&logoColor=white"/>
-<img src="https://img.shields.io/badge/PaperMC-Plugin%20Development-FFFFFF?style=for-the-badge&logo=paper&logoColor=black"/>
-<img src="https://img.shields.io/badge/Spigot-Custom%20Plugins-ED9B40?style=for-the-badge"/>
-
-</div>
-
-- ⚔️ Custom PvP and combat systems
-- 🏹 FFA, Duels, kits, and arena systems
-- 🧩 Custom Paper and Spigot plugins
-- 🎒 Custom items, weapons, and abilities
-- 🌍 Multi-world and teleportation systems
-- 📊 Scoreboards, TAB, NPCs, and GUIs
-- ⚡ Plugin optimization and server management
-
-### ☁️ 04. Cloud & DevOps
-
-Deploying, managing, and optimizing applications and server infrastructure.
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=docker,aws,linux,nginx,mysql,supabase,git,github" />
-
-</div>
-
-- 🐳 Docker containerization
-- ☁️ AWS and Alibaba Cloud
-- 🐧 Linux server administration
-- 🌐 Nginx web server configuration
-- 🗄️ MySQL and Supabase
-- 🔄 Deployment and application maintenance
-- 🔧 Infrastructure and server optimization
 
 ---
 
-### 🧠 My Development Workflow
+### 01. WEB ENGINEERING
+
+Developing responsive websites, full-stack applications, and backend architectures with modern technologies.
+
+**Technologies**
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,php,laravel,nodejs" />
+</p>
+
+| Domain | Technologies & Capabilities |
+|:--|:--|
+| Frontend | HTML5, CSS3, JavaScript, React, Tailwind CSS |
+| Backend | PHP, Laravel, Node.js, RESTful APIs |
+| Database | MySQL, Firebase, Supabase |
+| Integration | Authentication, Payment Systems, Third-party APIs |
+
+### 02. MOBILE ENGINEERING
+
+Building cross-platform mobile applications with modern interfaces, cloud services, and reliable application architecture.
+
+**Technologies**
+
+<p>
+<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio,java,kotlin" />
+</p>
+
+| Domain | Technologies & Capabilities |
+|:--|:--|
+| Framework | Flutter |
+| Languages | Dart, Java, Kotlin |
+| Backend | Firebase, REST APIs |
+| Services | Authentication, Cloud Firestore, Storage |
+| Development | Cross-platform applications, UI/UX, API integration |
+
+### 03. MINECRAFT ENGINEERING
+
+Designing and developing custom Minecraft plugins, multiplayer systems, and server infrastructure.
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/01-PLAN-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/02-DESIGN-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/03-DEVELOP-0891B2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/04-TEST-16A34A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/05-DEPLOY-DB2777?style=for-the-badge"/>
-
-<br/><br/>
-
-**"Design. Develop. Build. Deploy. Innovate."**
+<img src="https://img.shields.io/badge/MINECRAFT-JAVA%20EDITION-55AA55?style=flat-square&logo=minecraft&logoColor=white"/>
+<img src="https://img.shields.io/badge/PAPER-PLUGIN%20DEVELOPMENT-FFFFFF?style=flat-square&logo=paper&logoColor=black"/>
+<img src="https://img.shields.io/badge/SPIGOT-SERVER%20DEVELOPMENT-ED9B40?style=flat-square"/>
 
 </div>
 
+**Technologies**
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,maven,gradle,idea,git" />
+</p>
+
+| Domain | Technologies & Capabilities |
+|:--|:--|
+| Plugin Engineering | Paper API, Spigot API, Java |
+| Game Mechanics | PvP, FFA, Duels, Kits, Combat |
+| Server Systems | Multi-world, NPCs, Scoreboards, GUIs |
+| Custom Features | Items, Abilities, Commands, Events |
+| Infrastructure | Configuration, Optimization, Administration |
+
+### 04. CLOUD & DEVOPS ENGINEERING
+
+Managing cloud infrastructure, containerized applications, deployment environments, and Linux-based servers.
+
+**Technologies**
+
+<p>
+<img src="https://skillicons.dev/icons?i=docker,aws,linux,nginx,git,github,mysql,supabase" />
+</p>
+
+| Domain | Technologies & Capabilities |
+|:--|:--|
+| Cloud Platforms | AWS, Alibaba Cloud |
+| Containerization | Docker |
+| Infrastructure | Linux, Nginx |
+| Version Control | Git, GitHub |
+| Deployment | Application Hosting, Server Configuration |
+
+---
+
+## ENGINEERING WORKFLOW
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="20%">
+<b>01</b>
+<br/><br/>
+<strong>ANALYZE</strong>
+<br/>
+<sub>Requirements</sub>
+</td>
+<td align="center" width="20%">
+<b>02</b>
+<br/><br/>
+<strong>DESIGN</strong>
+<br/>
+<sub>Architecture</sub>
+</td>
+<td align="center" width="20%">
+<b>03</b>
+<br/><br/>
+<strong>DEVELOP</strong>
+<br/>
+<sub>Implementation</sub>
+</td>
+<td align="center" width="20%">
+<b>04</b>
+<br/><br/>
+<strong>VALIDATE</strong>
+<br/>
+<sub>Testing</sub>
+</td>
+<td align="center" width="20%">
+<b>05</b>
+<br/><br/>
+<strong>DEPLOY</strong>
+<br/>
+<sub>Maintenance</sub>
+</td>
+</tr>
+</table>
+
+<br/>
+
+<samp>ENGINEERED WITH PURPOSE. BUILT TO SCALE.</samp>
+
+</div>
